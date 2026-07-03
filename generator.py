@@ -17,7 +17,7 @@ from typing import List, Dict, Any, Optional
 
 from transformers import pipeline
 
-MODEL_NAME = "google/flan-t5-large" # Upgraded for better quality. Consider flan-t5-xl if you have a powerful GPU.
+MODEL_NAME = "google/flan-t5-base" # Original model for lower resource usage. Consider flan-t5-large/xl if you have a powerful GPU.
 
 _generator = None
 
@@ -25,7 +25,7 @@ _generator = None
 def _get_generator():
     global _generator
     if _generator is None:
-        _generator = pipeline("text2text-generation", model=MODEL_NAME)
+        _generator = pipeline("text-generation", model=MODEL_NAME)
     return _generator
 
 
