@@ -17,7 +17,7 @@ from typing import List, Dict, Any, Optional
 
 from transformers import pipeline
 
-MODEL_NAME = "google/flan-t5-base"
+MODEL_NAME = "google/flan-t5-large" # Upgraded for better quality. Consider flan-t5-xl if you have a powerful GPU.
 
 _generator = None
 
